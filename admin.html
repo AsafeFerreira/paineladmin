@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel Admin - Sabor & Arte</title>
+
+  <link rel="stylesheet" href="admin.css" />
+</head>
+
+<body>
+  <header class="cabecalho-admin">
+    <a href="#" class="logo-admin">
+      Sabor & <span>Arte</span>
+    </a>
+
+    <div class="usuario-admin">
+      <span>Olá, Usuario</span>
+      <div class="avatar-admin">U</div>
+      <button class="btn-sair">Sair</button>
+    </div>
+  </header>
+
+  <div class="layout-admin">
+    <aside class="sidebar-admin">
+      <nav class="menu-admin">
+        <p class="menu-titulo">MENU</p>
+
+        <a href="#" class="menu-link ativo">
+          <span class="menu-icone">▦</span>
+          <span>Visão Geral</span>
+        </a>
+
+        <a href="#" class="menu-link">
+          <span class="menu-icone">🍽</span>
+          <span>Receitas</span>
+        </a>
+
+        <a href="#" class="menu-link">
+          <span class="menu-icone">✎</span>
+          <span>Nova Receita</span>
+        </a>
+
+        <a href="#" class="menu-link">
+          <span class="menu-icone">🏷</span>
+          <span>Categorias</span>
+        </a>
+
+        <p class="menu-titulo configuracoes">CONFIGURAÇÕES</p>
+
+        <a href="#" class="menu-link">
+          <span class="menu-icone">👤</span>
+          <span>Perfil</span>
+        </a>
+
+        <a href="#" class="menu-link">
+          <span class="menu-icone">⚙</span>
+          <span>Preferências</span>
+        </a>
+
+        <a href="#" class="menu-link">
+          <span class="menu-icone">↪</span>
+          <span>Sair</span>
+        </a>
+      </nav>
+    </aside>
+
+    <main class="conteudo-admin">
+      <section class="painel-banner">
+        <div>
+          <span class="painel-tag">PAINEL ADMINISTRATIVO</span>
+          <h1>Gerencie suas receitas</h1>
+          <p>
+            Acompanhe, edite e organize as receitas publicadas no site Sabor & Arte.
+          </p>
+        </div>
+
+        <div class="painel-numero">04</div>
+      </section>
+
+      <section class="metricas-admin">
+        <article class="metrica-card">
+          <p>Receitas publicadas</p>
+          <strong>24</strong>
+        </article>
+
+        <article class="metrica-card">
+          <p>Rascunhos</p>
+          <strong>06</strong>
+        </article>
+
+        <article class="metrica-card">
+          <p>Categorias</p>
+          <strong>08</strong>
+        </article>
+      </section>
+
+      <section class="card-receitas">
+        <div class="card-topo">
+          <div>
+            <span class="subtitulo-card">ÚLTIMAS ATUALIZAÇÕES</span>
+            <h2>Receitas recentes</h2>
+          </div>
+
+          <button class="btn-nova-receita">
+            <span>+</span>
+            Nova receita
+          </button>
+        </div>
+
+        <div class="tabela-container">
+          <table class="tabela-receitas">
+            <thead>
+              <tr>
+                <th>Receita</th>
+                <th>Categoria</th>
+                <th>Status</th>
+                <th>Tempo</th>
+                <th>Dificuldade</th>
+                <th>Ações</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td class="nome-receita">Bolo de Cenoura com Cobertura Cremosa</td>
+
+                <td>
+                  <span class="badge badge-laranja">Sobremesa</span>
+                </td>
+
+                <td>
+                  <span class="status publicado">✓ Publicada</span>
+                </td>
+
+                <td>45 min</td>
+
+                <td>
+                  <span class="dificuldade facil">Fácil</span>
+                </td>
+
+                <td>
+                  <div class="acoes">
+                    <button class="btn-editar">Editar</button>
+                    <button class="btn-excluir">Excluir</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td class="nome-receita">Risoto de Queijo com Ervas Frescas</td>
+
+                <td>
+                  <span class="badge badge-dourado">Prato principal</span>
+                </td>
+
+                <td>
+                  <span class="status publicada">✓ Publicada</span>
+                </td>
+
+                <td>35 min</td>
+
+                <td>
+                  <span class="dificuldade medio">Médio</span>
+                </td>
+
+                <td>
+                  <div class="acoes">
+                    <button class="btn-editar">Editar</button>
+                    <button class="btn-excluir">Excluir</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td class="nome-receita">Salada Tropical com Molho de Laranja</td>
+
+                <td>
+                  <span class="badge badge-verde">Saudável</span>
+                </td>
+
+                <td>
+                  <span class="status publicada">✓ Publicada</span>
+                </td>
+
+                <td>20 min</td>
+
+                <td>
+                  <span class="dificuldade facil">Fácil</span>
+                </td>
+
+                <td>
+                  <div class="acoes">
+                    <button class="btn-editar">Editar</button>
+                    <button class="btn-excluir">Excluir</button>
+                  </div>
+                </td>
+              </tr>
+
+              <tr>
+                <td class="nome-receita">Torta de Frango com Massa Caseira</td>
+
+                <td>
+                  <span class="badge badge-amarelo">Salgado</span>
+                </td>
+
+                <td>
+                  <span class="status rascunho">▣ Rascunho</span>
+                </td>
+
+                <td>1h 10min</td>
+
+                <td>
+                  <span class="dificuldade medio">Médio</span>
+                </td>
+
+                <td>
+                  <div class="acoes">
+                    <button class="btn-editar">Editar</button>
+                    <button class="btn-excluir">Excluir</button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
